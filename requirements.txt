@@ -1,0 +1,9 @@
+# Dependencies for TrackingSMA:EMA.py
+# pandas pinned < 3.0 because the script calls df.to_excel("stocks.xlsx", "StockHoldings")
+# with a positional sheet name, which pandas 3.0 removed (now keyword-only).
+pandas<3
+robin_stocks
+yfinance
+matplotlib
+alpha_vantage
+openpyxl
